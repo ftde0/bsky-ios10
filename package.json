@@ -1,0 +1,15 @@
+{
+  "name": "bsky-ios10",
+  "version": "1.0",
+  "description": "",
+  "main": "backend81.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "author": "dxegom",
+  "license": "ISC"
+}

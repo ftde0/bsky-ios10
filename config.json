@@ -1,0 +1,7 @@
+{
+    "httpPort": 7030,
+    "useHttps": false,
+    "httpsPort": 7031,
+    "httpsCert": "path_to_https_cert",
+    "httpsKey": "path_to_https_priv_key"
+}
